@@ -1,1 +1,1 @@
-    "This folder is used to describe the walking style of npcs"
+Walking style = "Dance";
